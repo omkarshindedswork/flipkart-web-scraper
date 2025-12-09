@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlipScrape - Advanced Review Scraper</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1 class="title">FlipScrape</h1>
+            <p class="subtitle">Advanced Flipkart Review Scraper</p>
+        </div>
+
+        <!-- Search Box -->
+        <div class="search-container">
+            <input 
+                type="text" 
+                id="searchInput" 
+                class="search-input" 
+                placeholder="Enter product name (e.g., iPhone 13, Samsung TV...)"
+            />
+            <button id="searchBtn" class="search-btn">
+                <span id="btnText">🔍 SEARCH</span>
+            </button>
+        </div>
+
+        <!-- Loading Spinner -->
+        <div id="loadingSpinner" class="loading-spinner hidden">
+            <div class="spinner"></div>
+            <p>Scraping Flipkart...</p>
+        </div>
+
+        <!-- Results Section -->
+        <div id="resultsSection" class="results-section hidden">
+            <div class="results-header">
+                <h2 id="resultsTitle">Search Results</h2>
+                <span id="resultsCount" class="results-count"></span>
+            </div>
+
+            <!-- Results Table -->
+            <div class="table-container">
+                <table class="results-table">
+                    <thead>
+                        <tr>
+                            <th>Product Name</th>
+                            <th>Rating</th>
+                            <th>Price</th>
+                            <th>Description</th>
+                            <th>Verify</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tableBody">
+                        <!-- Rows will be inserted here -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- No Results Message -->
+        <div id="noResults" class="no-results hidden">
+            <div class="no-results-icon">📭</div>
+            <h3>No Results Found</h3>
+            <p>Try searching with a different product name</p>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>⚠️ Educational purposes only. Use responsibly.</p>
+        </div>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

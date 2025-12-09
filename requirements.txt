@@ -1,0 +1,7 @@
+flask
+flask-cors
+beautifulsoup4
+requests
+pymongo
+python-dotenv
+dnspython
